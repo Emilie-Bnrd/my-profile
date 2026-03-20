@@ -1,0 +1,126 @@
+body {
+	background-color: #F4F1F1;
+	font-family: Helvetica, serif ;
+	font-size: 16px;
+	line-height: 1.3;
+	font-weight: lighter;
+
+}
+
+
+
+
+
+.card {
+  background: white;
+  padding: 40px;
+  margin: 20px auto;
+  width: auto;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+	border-radius: 50%;
+	margin-bottom: 20px;
+}
+
+
+#logo {
+  box-shadow: 5px 5px 3px rgba(89, 75, 75, 0.3);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+#logo:hover {
+  border-radius: 20px; /* La photo passe de ronde à carrée arrondie au survol ! */
+  transform: rotate(5deg);
+}
+
+.btn-blue {
+  background-color: #735A5A; 
+  color: white;
+  padding: 15px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+/* Effet quand on passe la souris dessus */
+.btn-blue:hover {
+  background-color: #333; /* Une couleur un peu plus foncée au survol */
+  color: white;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-weight: 50px;
+}
+
+
+.card ul li i {
+  font-size: 40px;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+
+.card ul li i:hover {
+  color: #E4405F;
+  transform: scale(1.2);
+}
+
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: 600px;
+  }
+}
+
+@media (max-width: 500px) {
+  .container {
+    width: 400px;
+  }
+}
+
+
+
+
+
+strong {
+  font-weight: 700;
+}
+
+
+h1 {color: #664848;
+	font-family: Ubuntu;
+	font-weight: 600;
+	font-size: 45px;
+	font-weight: bold;
+}
+
+h2 {
+	color: #735A5A;
+	font-size: 30px;
+	font-family: Ubuntu;
+	line-height: 1;
+}
+
